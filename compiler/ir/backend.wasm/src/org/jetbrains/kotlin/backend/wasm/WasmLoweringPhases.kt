@@ -106,8 +106,6 @@ val wasmLowerings: List<NamedCompilerPhase<WasmBackendContext, IrModuleFragment,
 
     ::WasmCoroutinesSymbolsResolver,
 
-    ::WasmSafeCallChainFoldingLowering,
-
     ::createConstEvaluationPhase,
     ::createSpecializeSharedVariableBoxesPhase,
     ::RemoveInlineDeclarationsWithReifiedTypeParametersLowering,
@@ -245,6 +243,8 @@ val wasmLowerings: List<NamedCompilerPhase<WasmBackendContext, IrModuleFragment,
 
     ::WasmAssociativeReductionLowering,
     ::WasmTailCallLowering,
+
+    ::WasmSafeCallChainFoldingLowering,
 
     ::IrValidationAfterLoweringsSecondStagePhase,
 )
